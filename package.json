@@ -1,0 +1,14 @@
+{
+  "name": "familyflow",
+  "private": true,
+  "description": "FamilyFlow – Familien-Taschengeld & Aufgaben. Statische PWA, ohne eigenen Server.",
+  "scripts": {
+    "start": "python3 -m http.server 8080 --bind 0.0.0.0",
+    "serve": "python3 -m http.server 8080 --bind 0.0.0.0",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "24.36.1"
+  }
+}
